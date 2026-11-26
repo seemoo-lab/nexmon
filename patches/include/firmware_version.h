@@ -176,6 +176,7 @@
 
 // for CHIP_VER_BCM4383a3
 #define FW_VER_20_125_24_g0bd14df         1070
+#define FW_VER_20_25_929_120_g929dded     1071
 
 // for CHIP_VER_BCM4378b1
 #define FW_VER_18_90_5_0_7_8_177          1080
